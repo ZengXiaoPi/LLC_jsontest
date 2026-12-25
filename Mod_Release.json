@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 3004225,
         "digest": "sha256:6e7f488e73e8c9c5214bdb0f635e4e152a5b88f4e7c8d2af66396aedd8e5931f",
-        "download_count": 4781,
+        "download_count": 5387,
         "created_at": "2026-12-17T17:50:43Z",
         "updated_at": "2026-12-17T17:50:45Z",
         "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121801/LimbusLocalize_2026121801.7z"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 6212331,
         "digest": "sha256:ea82502f57b380feae8c19f9927e8f154908143eda48f7ee2c24d95af66fc17c",
-        "download_count": 1593,
+        "download_count": 1849,
         "created_at": "2026-12-17T17:50:46Z",
         "updated_at": "2026-12-17T17:50:48Z",
         "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121801/LimbusLocalize_2026121801.zip"
@@ -219,7 +219,7 @@
         "state": "uploaded",
         "size": 6212306,
         "digest": "sha256:a59b24929479c3264b772050653d7c33a8cc4016ef3e47cc5d518f445fc9cf1d",
-        "download_count": 214,
+        "download_count": 215,
         "created_at": "2026-12-17T11:46:55Z",
         "updated_at": "2026-12-17T11:46:57Z",
         "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121701/LimbusLocalize_2026121701.zip"
@@ -334,7 +334,7 @@
         "state": "uploaded",
         "size": 6203892,
         "digest": "sha256:434946ae7255563117cf7fac5fea99479647be27d96f894e72b0c9f4e3c4d2cb",
-        "download_count": 1336,
+        "download_count": 1337,
         "created_at": "2026-12-12T05:41:03Z",
         "updated_at": "2026-12-12T05:41:05Z",
         "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121201/LimbusLocalize_2026121201.zip"
