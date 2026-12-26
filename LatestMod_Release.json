@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/486791227",
-  "assets_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/486791227/assets",
-  "upload_url": "https://uploads.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/486791227/assets{?name,label}",
-  "html_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121801",
-  "id": 486791227,
+  "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/497328179",
+  "assets_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/497328179/assets",
+  "upload_url": "https://uploads.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/497328179/assets{?name,label}",
+  "html_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026122501",
+  "id": 497328179,
   "author": {
     "login": "ZengXiaoPi",
     "id": 102937102,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJEfP9s4dA9g7",
-  "tag_name": "2026121801",
+  "node_id": "RE_kwDOJEfP9s4dpKAz",
+  "tag_name": "2026122501",
   "target_commitish": "main",
-  "name": "2026121801",
+  "name": "2026122501",
   "draft": false,
   "immutable": false,
   "prerelease": false,
   "created_at": "2026-08-06T10:49:53Z",
-  "updated_at": "2026-12-17T17:50:48Z",
-  "published_at": "2026-12-17T17:50:42Z",
+  "updated_at": "2026-12-25T13:00:11Z",
+  "published_at": "2026-12-25T12:59:58Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/assets/897055734",
-      "id": 897055734,
-      "node_id": "RA_kwDOJEfP9s41d_v2",
-      "name": "LimbusLocalize_2026121801.7z",
+      "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/assets/940650353",
+      "id": 940650353,
+      "node_id": "RA_kwDOJEfP9s44ES9x",
+      "name": "LimbusLocalize_2026122501.7z",
       "label": "",
       "uploader": {
         "login": "ZengXiaoPi",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 3004225,
-      "digest": "sha256:6e7f488e73e8c9c5214bdb0f635e4e152a5b88f4e7c8d2af66396aedd8e5931f",
-      "download_count": 5387,
-      "created_at": "2026-12-17T17:50:43Z",
-      "updated_at": "2026-12-17T17:50:45Z",
-      "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121801/LimbusLocalize_2026121801.7z"
+      "size": 3017231,
+      "digest": "sha256:6e5ac6009ec11d8dbb2f8e01c89f1d87aefd7badca4cbb207c9d02ea5fc8ee40",
+      "download_count": 2373,
+      "created_at": "2026-12-25T13:00:00Z",
+      "updated_at": "2026-12-25T13:00:07Z",
+      "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026122501/LimbusLocalize_2026122501.7z"
     },
     {
-      "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/assets/897055955",
-      "id": 897055955,
-      "node_id": "RA_kwDOJEfP9s41d_zT",
-      "name": "LimbusLocalize_2026121801.zip",
+      "url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/assets/940650993",
+      "id": 940650993,
+      "node_id": "RA_kwDOJEfP9s44ETHx",
+      "name": "LimbusLocalize_2026122501.zip",
       "label": "",
       "uploader": {
         "login": "ZengXiaoPi",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 6212331,
-      "digest": "sha256:ea82502f57b380feae8c19f9927e8f154908143eda48f7ee2c24d95af66fc17c",
-      "download_count": 1849,
-      "created_at": "2026-12-17T17:50:46Z",
-      "updated_at": "2026-12-17T17:50:48Z",
-      "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026121801/LimbusLocalize_2026121801.zip"
+      "size": 6241394,
+      "digest": "sha256:e1e5b67b02a788d5d10de869c8978e739605fa17701671c7c3d3525957bc9b12",
+      "download_count": 550,
+      "created_at": "2026-12-25T13:00:08Z",
+      "updated_at": "2026-12-25T13:00:10Z",
+      "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2026122501/LimbusLocalize_2026122501.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/tarball/2026121801",
-  "zipball_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/zipball/2026121801",
-  "body": "2026121801版资源更新\n2026121801 version Resource Update\n-----\n[什么？购买了Mirror酱CDK？点击这里⚡高⚡速⚡下载最新版工具箱！](https://mirrorchyan.com/zh/projects?rid=LLC_MOD_Toolbox&source=LLCGH-release)"
+  "tarball_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/tarball/2026122501",
+  "zipball_url": "https://api.github.com/repos/LocalizeLimbusCompany/LocalizeLimbusCompany/zipball/2026122501",
+  "body": "2026122501版资源更新\n2026122501 version Resource Update\n-----\n[什么？购买了Mirror酱CDK？点击这里⚡高⚡速⚡下载最新版工具箱！](https://mirrorchyan.com/zh/projects?rid=LLC_MOD_Toolbox&source=LLCGH-release)"
 }
