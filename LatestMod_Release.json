@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3017399,
       "digest": "sha256:a77ff7919b112ca7732c3f842e7f67cebd18101690bc2b6f2c2154c1b414a3d4",
-      "download_count": 631,
+      "download_count": 1936,
       "created_at": "2027-01-01T05:46:39Z",
       "updated_at": "2027-01-01T05:46:40Z",
       "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2027010101/LimbusLocalize_2027010101.7z"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6242153,
       "digest": "sha256:f56ec6eb6d23f18aa2e9e4a52bf6fade75e4d35680e55e0fc9994e255bea82d4",
-      "download_count": 229,
+      "download_count": 756,
       "created_at": "2027-01-01T05:46:42Z",
       "updated_at": "2027-01-01T05:46:43Z",
       "browser_download_url": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/download/2027010101/LimbusLocalize_2027010101.zip"
